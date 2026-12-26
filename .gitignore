@@ -1,0 +1,31 @@
+# ROS 2 / colcon 编译产物
+build/
+install/
+log/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# 日志与 rosbag 数据
+*.log
+*.db3
+*.mcap
+*.bag
+*.bag.active
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 大体积模型、数据集、压缩包
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar.gz
+*.rar
+*.7z
